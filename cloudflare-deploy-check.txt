@@ -1,0 +1,1 @@
+Cloudflare Pages auto-deploy check. Created 2026-12-19 20:19 UTC by Instinct to confirm that a push to main deploys automatically.
